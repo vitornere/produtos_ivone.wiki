@@ -16,6 +16,9 @@ Trazer a facilidade de acesso aos produtos apresentados no site referido para os
 |[[images/python.png]]|Python é uma linguagem de programação de alto nível, interpretada, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte.|
 |[[images/django.png]]|Django é um framework para desenvolvimento rápido para web, escrito em Python, que utiliza o padrão MTV (model - template - view). |
 |[[images/heroku.png]]|Heroku é uma plataforma de nuvem como um serviço ( PaaS) com suporte para várias linguagens de programação. A utilização dele no projeto permitirá a Entrega Contínua. |
+|[[images/bootstrap.png]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
+
+
 * Trello; 
 * GitHub; 
 * GitKraken; 
