@@ -1,3 +1,3 @@
 ## Sobre
-## Gerenciamento do projeto
-## Documentação
+### Gerenciamento do projeto
+### Documentação
