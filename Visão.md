@@ -16,8 +16,7 @@ O objetivo do projeto é trazer uma maior facilidade de interação entre os cli
 | [vitornere](https://github.com/vitornere) | Vitor Nere          | @gmail.com|
 | [wiltonsr](https://github.com/wiltonsr)   |Wilton Rodrigues     |wiltonsr94@gmail.com|
 
-### 2.2 Metodologia
-### 2.3 Ferramentas
+### 2.2 Ferramentas
 |Ferramenta|Descrição|
 |---|---|
 |[[images/github.png]]|GitHub é um Serviço de Web Hosting Compartilhado para projetos que usam o controle de versionamento Git.|
@@ -36,5 +35,3 @@ O objetivo do projeto é trazer uma maior facilidade de interação entre os cli
 Caso ocorram mudanças nas estórias de usuário ou em quaisquer itens que foram identificados e estão especificados neste documento, essas mudanças devem ser refletidas no próprio, a fim de evitar a perda da sua integridade.
 
 ## 4. Funcionalidades do sistema
-### 4.1 Estórias de usuário
-### 4.2 Regras de negócio
