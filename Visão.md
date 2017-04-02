@@ -10,11 +10,11 @@ Trazer a facilidade de acesso aos produtos apresentados no site referido para os
 ### 2.1 Participantes
 |Usuário|Nome|Email|
 |---|---|---|
-||| @gmail.com|
-||| @gmail.com|
-||| @gmail.com|
-||| @gmail.com|
-|wiltonsr|Wilton Rodrigues|wiltonsr94@gmail.com|
+| [skingk](https://github.com/SkiNgK)       | Flávio Costa      | @gmail.com|
+| [leafar29](https://github.com/leafar29)   | Rafael Makaha     | @gmail.com|
+| [renan601](https://github.com/renan601)   | Renan Welz Schadt | @gmail.com|
+| [vitornere](https://github.com/vitornere) | Vitor Nere        | @gmail.com|
+| [wiltonsr](https://github.com/wiltonsr)   |Wilton Rodrigues   |wiltonsr94@gmail.com|
 
 ### 2.2 Metodologia
 ### 2.3 Ferramentas
