@@ -10,7 +10,7 @@ O objetivo do projeto é trazer uma maior facilidade de interação entre os cli
 ### 2.1 Participantes
 |Usuário|Nome|Email|
 |---|---|---|
-| [skingk](https://github.com/SkiNgK)       | Flávio Costa (coach)| @gmail.com|
+| [skingk](https://github.com/SkiNgK)       | Flávio Costa (coach)| flaviocosta12@gmail.com|
 | [leafar29](https://github.com/leafar29)   | Rafael Makaha       | @gmail.com|
 | [renan601](https://github.com/renan601)   | Renan Welz Schadt   | @gmail.com|
 | [vitornere](https://github.com/vitornere) | Vitor Nere          | @gmail.com|
