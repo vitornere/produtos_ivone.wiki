@@ -1,1 +1,18 @@
 # Visão
+
+## 1. Introdução
+### 1.1 Finalidade
+### 1.2 Visão Geral
+
+## 2. Planejamento
+### 2.1 Papéis e Responsabilidades 
+### 2.2 Metodologia
+### 2.3 Ferramentas
+
+## 3. Visão geral do sistema
+### 3.1 Perspectiva
+### 3.2 Suposições e Dependências
+
+## 4. Funcionalidades do sistema
+### 4.1 Estórias de usuário
+### 4.2 Regras de negócio
