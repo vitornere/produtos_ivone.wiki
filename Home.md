@@ -8,6 +8,4 @@ Um catálogo eletrônico web de produtos de de beleza, roupas e objetos, central
 
 ## Quem é o público dos Produtos Ivone?
 
-***
-
 # Equipe do projeto:
