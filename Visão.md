@@ -17,14 +17,10 @@ Trazer a facilidade de acesso aos produtos apresentados no site referido para os
 |[[images/django.png]]|Django é um framework para desenvolvimento rápido para web, escrito em Python, que utiliza o padrão MTV (model - template - view). |
 |[[images/heroku.png]]|Heroku é uma plataforma de nuvem como um serviço ( PaaS) com suporte para várias linguagens de programação. A utilização dele no projeto permitirá a Entrega Contínua. |
 |[[images/bootstrap.jpg]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
-
-
-* Trello; 
-* GitHub; 
-* GitKraken; 
-* WhatsApp,;
-* Google Driver.
-
+|[[images/trellos.png]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
+|[[images/kraken.png]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
+|[[images/whatappd.png]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
+|[[images/drive.png]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
 
 ## 3. Visão geral do sistema
 ### 3.1 Perspectiva
