@@ -11,5 +11,6 @@
 ### Ferramentas de desenvolvimento
 * [Django](https://www.djangoproject.com/)
 * [Heroku](https://www.heroku.com/)
+* [Mysql](https://www.mysql.com/)
 
 
