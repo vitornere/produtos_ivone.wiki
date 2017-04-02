@@ -8,5 +8,8 @@
 * [Documento de visão](https://github.com/vitornere/produtos_ivone/wiki/Vis%C3%A3o)
 * [[Documento de requisitos]]
 * [[Documento de arquitetura]]
+### Ferramentas de desenvolvimento
+* [Django](https://www.djangoproject.com/)
+* [Heroku](https://www.heroku.com/)
 
 
