@@ -20,6 +20,7 @@ Trazer a facilidade de acesso aos produtos apresentados no site referido para os
 ## 3. Visão geral do sistema
 ### 3.1 Perspectiva
 ### 3.2 Suposições e Dependências
+Caso ocorram mudanças nas estórias de usuário ou em quaisquer itens que foram identificados e estão especificados neste documento, essas mudanças devem ser refletidas no próprio, a fim de evitar a perda da sua integridade.
 
 ## 4. Funcionalidades do sistema
 ### 4.1 Estórias de usuário
