@@ -8,5 +8,5 @@ Um catálogo eletrônico web de produtos de de beleza, roupas e objetos, central
 | Flávio Costa  | [Skingk](https://github.com/SkiNgK)  |
 | Rafael Makaha |  [Leafar29](https://github.com/leafar29) |
 |  |  () |
-|  Vitor Nere |   |
+|  Vitor Nere |  [Vitornere]((https://github.com/vitornere)) |
 |  Wilton Rodrigues | [Wiltonsr](https://github.com/wiltonsr)  |
