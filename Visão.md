@@ -7,7 +7,14 @@ Trazer a facilidade de acesso aos produtos apresentados no site referido para os
 ### 1.2 Visão Geral
 
 ## 2. Planejamento
-### 2.1 Papéis e Responsabilidades 
+### 2.1 Participantes
+|Usuário|Nome|Email|
+|---|---|---|
+||| @gmail.com|
+||| @gmail.com|
+||| @gmail.com|
+|wiltonsr|Wilton Rodrigues|braynwilton@gmail.com|
+
 ### 2.2 Metodologia
 ### 2.3 Ferramentas
 |Ferramenta|Descrição|
