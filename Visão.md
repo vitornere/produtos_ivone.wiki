@@ -2,7 +2,7 @@
 
 ## 1. Introdução
 ### 1.1 Finalidade
-Trazer a facilidade de acesso aos produtos apresentados no site referido para os usuários que desejam adquirir os serviços Ivone.
+O objetivo do projeto é trazer uma maior facilidade de interação entre os clientes que tem a motivação de comprar os produtos Ivone e a dona do produto, que oferece estes produtos.
 
 ### 1.2 Visão Geral
 
