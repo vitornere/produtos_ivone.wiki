@@ -1,6 +1,7 @@
 ![Imgur](http://i.imgur.com/Phmigdp.png)
 ## Sobre
 ### Gerenciamento do projeto
+* [[Canvas]]
 * [[Metodologia]]
 * [[Kanban]]
 ### Documentação
