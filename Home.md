@@ -7,6 +7,6 @@ Um catálogo eletrônico web de produtos de de beleza, roupas e objetos, central
 |---|---|
 | Flávio Costa  | [Skingk](https://github.com/SkiNgK)  |
 | Rafael Makaha |  [Leafar29](https://github.com/leafar29) |
-|  |  () |
+|  Renan Welz Schadt| [renan601](https://github.com/renan601) |
 |  Vitor Nere |  [Vitornere]((https://github.com/vitornere)) |
 |  Wilton Rodrigues | [Wiltonsr](https://github.com/wiltonsr)  |
