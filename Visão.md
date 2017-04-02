@@ -17,10 +17,10 @@ Trazer a facilidade de acesso aos produtos apresentados no site referido para os
 |[[images/django.png]]|Django é um framework para desenvolvimento rápido para web, escrito em Python, que utiliza o padrão MTV (model - template - view). |
 |[[images/heroku.png]]|Heroku é uma plataforma de nuvem como um serviço ( PaaS) com suporte para várias linguagens de programação. A utilização dele no projeto permitirá a Entrega Contínua. |
 |[[images/bootstrap.jpg]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
-|[[images/trellos.png]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
-|[[images/kraken.png]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
-|[[images/whatappd.png]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
-|[[images/drive.png]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
+|[[images/trello.jpg]]|O Trello é um aplicativo de gerenciamento de projeto baseado na web utilizado para gerencia as atividades da equipe e do projeto. |
+|[[images/kraken.png]]|O GitKraken é um cliente multi-plataforma Git com eficiência, elegância e confiabilidade no núcleo, feito para devs por devs. |
+|[[images/whatapp.png]]|WhatsApp Messenger é um aplicativo multiplataforma de mensagens instantâneas e chamadas de voz para smartphones utilizado para comunicação do grupo. |
+|[[images/drive.png]]|Google Drive é um serviço de armazenamento e sincronização de arquivos colaborativo e online. |
 
 ## 3. Visão geral do sistema
 ### 3.1 Perspectiva
