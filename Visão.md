@@ -13,7 +13,8 @@ Trazer a facilidade de acesso aos produtos apresentados no site referido para os
 ||| @gmail.com|
 ||| @gmail.com|
 ||| @gmail.com|
-|wiltonsr|Wilton Rodrigues|braynwilton@gmail.com|
+||| @gmail.com|
+|wiltonsr|Wilton Rodrigues|wiltonsr94@gmail.com|
 
 ### 2.2 Metodologia
 ### 2.3 Ferramentas
