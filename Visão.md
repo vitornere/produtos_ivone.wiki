@@ -5,6 +5,7 @@
 O objetivo do projeto é trazer uma maior facilidade de interação entre os clientes que tem a motivação de comprar os produtos Ivone e a dona do produto, que oferece estes produtos.
 
 ### 1.2 Visão Geral
+O sistema é um catálogo eletrônico web de produtos de de beleza, roupas e objetos, centralizando várias marcas em um único lugar, sendo possível criar seus pedidos durante a navegação das revistas.
 
 ## 2. Planejamento
 ### 2.1 Participantes
@@ -31,7 +32,11 @@ O objetivo do projeto é trazer uma maior facilidade de interação entre os cli
 
 ## 3. Visão geral do sistema
 ### 3.1 Perspectiva
+O sistema será uma aplicação web, que possuirá o gerenciamento de pedidos de produtos de beleza, gerenciamento de listas de produtos e controle de cadastro de usuários.
+
 ### 3.2 Suposições e Dependências
 Caso ocorram mudanças nas estórias de usuário ou em quaisquer itens que foram identificados e estão especificados neste documento, essas mudanças devem ser refletidas no próprio, a fim de evitar a perda da sua integridade.
 
 ## 4. Funcionalidades do sistema
+### 4.1 Funcionalidades
+### 4.2 Restrições
