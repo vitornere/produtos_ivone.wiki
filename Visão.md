@@ -39,4 +39,14 @@ Caso ocorram mudanças nas estórias de usuário ou em quaisquer itens que foram
 
 ## 4. Funcionalidades do sistema
 ### 4.1 Funcionalidades
+
+1. Visualizar catálogo - O usuário poderá visualizar os revistas de produtos de beleza de diversas marcas.
+2. Cadastro por convite - O usuário poderá se cadastrar no sistema via convite.
+3. Manter pedido - O usuário poderá gerenciar seus pedidos dentro do sistema.
+4. Enviar pedido - O usuário poderá enviar seus pedido para a revendedor.
+ 
 ### 4.2 Restrições
+
+1. O sistema apenas pode ser acessado com internet.
+2. O sistema apenas pode enviar pedidos de usuários convidados.
+
