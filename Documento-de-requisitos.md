@@ -5,9 +5,9 @@
 O objetivo deste documento é registrar os requisitos do sistema, sendo as _user_ _stories_ que fazem parte do escopo do nosso projeto.
 
 ## 2. Requisitos do sistema
-### 2.1. User Stories
+### 2.1. Funcionais
 
-|  ID | Estórias de Usuário  | Prioridade  |
+|  ID | Descrição  | Prioridade  |
 |---|---|---|
 | US01  |  Eu como Visitante gostaria de visualizar todas as revistas |   |
 | US02  |  Eu como Visitante gostaria de entrar em contato com o dono para poder receber um convite para acesso |   |
@@ -23,18 +23,21 @@ O objetivo deste documento é registrar os requisitos do sistema, sendo as _user
 | US12  |  Eu como Administrador gostaria de baixar os pedidos por ordem de revista |   |
 | US13  |  Eu como Administrador gostaria de enviar um convite que permite a partir de um e-mail criar uma nova conta |   
 
-## 2.2. Regras de negócio
+## 2.2. Não Funcionais
 
-| ID  | Regra de Negócio  |  Vínculo |
+| ID  | Descrição  |  Vínculo |
 |---|---|---|
-| RN01  | O sistema deve ser de fácil utilização, autoexplicativo e deve ser intuitivo para que o usuário esteja apto a usá-lo no primeiro contato com a plataforma.  |  Todo o sistema |
-| RN02  | O sistema deve manter os dados salvos em uma memória para caso ocorra um erro no sistema, os dados digitados não sejam perdidos. Caso uma falha ocorra, o sistema deve estar apto para utilização em no máximo 1 dia. O sistema deve ficar disponível pelo menos 21 horas por dia (06:00 as 00:00).  |  Todo o sistema |
-| RN03  | O sistema deve levar no máximo 3 segundos para RESPONDER uma requisição.  |  Todo o sistema |
-| RN04  | O sistema deve ser Web e deve funcionar no Google Chrome Versão 43.0.2357.81 e no Mozilla Firefox Versão 35.0.1 ou versões superiores a estas.  |  Todo o sistema |
-| RN05  | O sistema deve ser desenvolvido em Python Django.  |  Todo o sistema |
-| RN06  | O sistema deve se comunicar com o banco de dados _PostGress_ para o registro das informações.  |  Todo o sistema |
-| RN07  | O sistema deverá registrar os dados dos clientes de maneira sigilosa para garantir a privacidade dos mesmos.  |  Todo o sistema |
-| RN08  | O sistema deverá possuir dois níveis de acesso: Administrador e Cliente|  Todo o sistema |
-| RN09  | O sistema deverá ter um painel de controle contendo todas funcionalidades de Administrador  |  Todo o sistema |
-| RN10  | O cadastro para o sistema não será aberto, somente para convidados a partir de um e-mail.  |  Todo o sistema |
-| RN11  | O convite enviado por e-mail, irá conter um link com um _hash_criado a partir do e-mail da pessoa, onde redireciona para uma página que valida o _hash_ e permite a conta a ser criada  |  US14  |
+| RNF01  | O sistema deve ser de fácil utilização, autoexplicativo e deve ser intuitivo para que o usuário esteja apto a usá-lo no primeiro contato com a plataforma.  |  Todo o sistema |
+| RNF02  | O sistema deve manter os dados salvos em uma memória para caso ocorra um erro no sistema, os dados digitados não sejam perdidos. |  Todo o sistema |
+|RNF03 |O sistema deve ficar disponível pelo menos 21 horas por dia (06:00 as 00:00).  |Todo o sistema|
+| RNF04  | O sistema deve levar no máximo 3 segundos para RESPONDER uma requisição.  |  Todo o sistema |
+| RNF05  | O sistema deve ser Web e deve funcionar no Google Chrome Versão 43.0.2357.81 e no Mozilla Firefox Versão 35.0.1 ou versões superiores a estas.  |  Todo o sistema |
+| RNF06  | O sistema deve ser desenvolvido em Python Django.  |  Todo o sistema |
+| RNF07  | O sistema deve utilizar o banco de dados _PostGress_ para o registro das informações.  |  Todo o sistema |
+| RNF08  | O sistema deverá registrar os dados dos clientes de maneira sigilosa para garantir a privacidade dos mesmos.  |  Todo o sistema |
+| RNF09  | De acordo com a RN01, o convite enviado por e-mail, irá conter um link com um _hash_criado a partir do e-mail da pessoa, onde redireciona para uma página que valida o _hash_ e permite a conta a ser criada  |  US14  |
+
+## 2.3. Regras de negócio
+| ID  | Descrição  |  Vínculo |
+|---|---|---|
+| RN01  | O cadastro para o sistema não será aberto, somente para convidados a partir de um e-mail.  |  Todo o sistema |
