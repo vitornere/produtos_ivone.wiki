@@ -32,12 +32,9 @@ O objetivo deste documento é registrar os requisitos do sistema, sendo as _user
 | RN03  | O sistema deve levar no máximo 3 segundos para RESPONDER uma requisição.  |  Todo o sistema |
 | RN04  | O sistema deve ser Web e deve funcionar no Google Chrome Versão 43.0.2357.81 e no Mozilla Firefox Versão 35.0.1 ou versões superiores a estas.  |  Todo o sistema |
 | RN05  | O sistema deve ser desenvolvido em Python Django.  |  Todo o sistema |
-| RN06  | O sistema deve se comunicar com o banco de dados PostGress para o registro das informações.  |  Todo o sistema |
+| RN06  | O sistema deve se comunicar com o banco de dados _PostGress_ para o registro das informações.  |  Todo o sistema |
 | RN07  | O sistema deverá registrar os dados dos clientes de maneira sigilosa para garantir a privacidade dos mesmos.  |  Todo o sistema |
-| RN08  | O sistema deverá possuir dois níveis de acesso:
-*Administrador: Pode adicionar, atualizar ou excluir uma revista. Visualizar os pedidos do mês, dos últimos 3 meses, do ano atual e/ou todos. Gerar um relatório em PDF de alguma visualização.
-*Cliente: Pode visualizar as revistas disponíveis. Criar, visualizar, editar e excluir seus pedidos. Efetuar o pagamento de um pedido.
-  |  Todo o sistema |
+| RN08  | O sistema deverá possuir dois níveis de acesso: Administrador e Cliente|  Todo o sistema |
 | RN09  | O sistema deverá ter um painel de controle contendo todas funcionalidades de Administrador  |  Todo o sistema |
 | RN10  | O cadastro para o sistema não será aberto, somente para convidados a partir de um e-mail.  |  Todo o sistema |
-| RN11  | O convite enviado por email, irá conter um link com um hash criado a partir do email da pessoa, onde redireciona para uma página que valida o hash e permite a conta a ser criada  |  US14  |
+| RN11  | O convite enviado por e-mail, irá conter um link com um _hash_criado a partir do e-mail da pessoa, onde redireciona para uma página que valida o _hash_ e permite a conta a ser criada  |  US14  |
