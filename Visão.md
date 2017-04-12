@@ -24,7 +24,7 @@ O sistema é um catálogo eletrônico web de produtos de de beleza, roupas e obj
 |[[images/python.png]]|Python é uma linguagem de programação de alto nível, interpretada, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte.|
 |[[images/django.png]]|Django é um framework para desenvolvimento rápido para web, escrito em Python, que utiliza o padrão MTV (model - template - view). |
 |[[images/heroku.png]]|Heroku é uma plataforma de nuvem como um serviço ( PaaS) com suporte para várias linguagens de programação. A utilização dele no projeto permitirá a Entrega Contínua. |
-|[[images/bootstrap.jpg]]|O Bootstrap é o framework HTML, CSS e JS para o desenvolvimento de projetos responsivos na web. |
+|[[images/materialize.png]]|Materialize CSS é um framework CSS/JS, baseado no Material Design (Google), com vários componentes já implementados, facilitando a criação de uma interface de usuário mais bonita. |
 |[[images/trello.jpg]]|O Trello é um aplicativo de gerenciamento de projeto baseado na web utilizado para gerencia as atividades da equipe e do projeto. |
 |[[images/kraken.png]]|O GitKraken é um cliente multi-plataforma Git com eficiência, elegância e confiabilidade no núcleo, feito para devs por devs. |
 |[[images/whatapp.png]]|WhatsApp Messenger é um aplicativo multiplataforma de mensagens instantâneas e chamadas de voz para smartphones utilizado para comunicação do grupo. |
