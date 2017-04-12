@@ -2,7 +2,7 @@
 
 ## 1. Introdução
 ### 1.1. Finalidade
-O objetivo deste documento é registrar as _user_ _stories_ que serão tratadas no nosso projeto.
+O objetivo deste documento é registrar os requisitos do sistema, sendo as _user_ _stories_ que fazem parte do escopo do nosso projeto.
 
 ## 2. Requisitos do sistema
 ### 2.1. User Stories
