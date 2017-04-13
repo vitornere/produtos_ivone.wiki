@@ -7,4 +7,6 @@ A construção deste projeto será baseada em práticas Scrum. Ele será dividid
 ## XP
 
 Também serão utilizadas técnicas e práticas derivadas da metodologia XP. Não só elas são considerados boas práticas por parte da indústria e da academia. A maior parte deles será seguida ao longo do processo, com algumas exceções que representariam uma grande dificuldade, sendo assim aplicadas apenas nos estágios finais de produção. Serão aplicadas as seguintes práticas:
-
+  - Simple Design;  
+  - Pair Programming;  
+  - Move People Around;    
