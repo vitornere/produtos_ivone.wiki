@@ -11,7 +11,14 @@
 ### Ferramentas de desenvolvimento
 * [Django](https://www.djangoproject.com/)
 * [Heroku](https://www.heroku.com/)
+* [Pythonanywhere](https://www.pythonanywhere.com/)
 * [Mysql](https://www.mysql.com/)
 * [Materialize](http://materializecss.com/)
+* [Code Climate](https://codeclimate.com/)
+* [Travis CI](https://travis-ci.com/auth)
+* [Quantified Code](https://www.quantifiedcode.com/)
+### Produção
+* [Produtos Ivone](http://vitornere.pythonanywhere.com/)
+
 
 
